@@ -1,18 +1,6 @@
 {
-  "generated_at": "2026-11-28T23:01:52.723445+00:00",
+  "generated_at": "2026-11-29T04:02:49.660994+00:00",
   "events": [
-    {
-      "title": "Rocky",
-      "duration": "119 min",
-      "description": "Dans les quartiers populaires de Philadelphie, Rocky Balboa dispute de temps à autre, pour quelques dizaines de dollars, des combats de boxe sous l'appellation de \"l'étalon italien\". Cependant, Mickey, son vieil entraîneur, le laisse tomber. Pendant ce temps, Apollo Creed, le champion du monde de boxe catégorie poids lourd, recherche un nouvel adversaire pour remettre son titre en jeu. Son choix se portera sur Rocky.",
-      "poster": "https://all.web.img.acsta.net/img/0c/23/0c234267401d128600aae7acfbddbada.jpg",
-      "genres": "Drame",
-      "certificate": "U",
-      "release": "1977-03-23T00:00:00.000Z",
-      "cinema": "CGR Buxerolles",
-      "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011036"
-    },
     {
       "title": "Gremlins",
       "duration": "105 min",
@@ -23,7 +11,19 @@
       "release": "1984-12-05T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774887"
+      "scraped_at": "2026-11-29T04:01:31.668877"
+    },
+    {
+      "title": "La La Land",
+      "duration": "128 min",
+      "description": "Au cœur de Los Angeles, une actrice en devenir prénommée Mia sert des cafés entre deux auditions. De son côté, Sebastian, passionné de jazz, joue du piano dans des clubs miteux pour assurer sa subsistance. Tous deux sont bien loin de la vie rêvée à laquelle ils aspirent…Le destin va réunir ces doux rêveurs, mais leur coup de foudre résistera-t-il aux tentations, aux déceptions, et à la vie trépidante d’Hollywood ?",
+      "poster": "https://all.web.img.acsta.net/pictures/16/11/10/13/52/169386.jpg",
+      "genres": "Comédie musicale, Romance",
+      "certificate": "U",
+      "release": "2017-01-25T00:00:00.000Z",
+      "cinema": "CGR Castille",
+      "source": "https://www.cgrcinemas.fr/horaire-film/p0096-cgr-poitiers-castille/",
+      "scraped_at": "2026-11-29T04:01:22.279525"
     },
     {
       "title": "Spider-Man: Brand New Day",
@@ -33,9 +33,9 @@
       "genres": "Action, Aventure, Fantastique, Science fiction",
       "certificate": "U",
       "release": "2026-07-29T00:00:00.000Z",
-      "cinema": "CGR Buxerolles",
-      "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011034"
+      "cinema": "CGR Castille",
+      "source": "https://www.cgrcinemas.fr/horaire-film/p0096-cgr-poitiers-castille/",
+      "scraped_at": "2026-11-29T04:01:22.279531"
     },
     {
       "title": "Spider-Man: Brand New Day",
@@ -47,19 +47,7 @@
       "release": "2026-07-29T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774876"
-    },
-    {
-      "title": "Heart Of The Beast",
-      "duration": "101 min",
-      "description": "Après un terrible crash d’avion, James Belmont, ancien des forces spéciales, se retrouve perdu au cœur de l’Alaska avec son chien Odin, depuis toujours à ses côtés. Livrés à eux-mêmes dans une nature aussi magnifique qu’impitoyable, ils devront puiser dans leurs dernières forces pour survivre ensemble.",
-      "poster": "https://all.web.img.acsta.net/img/6f/af/6faf7d9aa879bd9374e773f31db44956.jpg",
-      "genres": "Action, Aventure",
-      "certificate": "U",
-      "release": "2026-09-23T00:00:00.000Z",
-      "cinema": "CGR Buxerolles",
-      "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.010908"
+      "scraped_at": "2026-11-29T04:01:31.668865"
     },
     {
       "title": "Heart Of The Beast",
@@ -71,7 +59,7 @@
       "release": "2026-09-23T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774812"
+      "scraped_at": "2026-11-29T04:01:31.668802"
     },
     {
       "title": "Kraken",
@@ -83,7 +71,7 @@
       "release": "2026-09-30T00:00:00.000Z",
       "cinema": "CGR Buxerolles",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011011"
+      "scraped_at": "2026-11-29T04:01:12.838753"
     },
     {
       "title": "Ducobu et le fantôme de Saint-Potache",
@@ -95,7 +83,7 @@
       "release": "2026-10-07T00:00:00.000Z",
       "cinema": "CGR Buxerolles",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.010996"
+      "scraped_at": "2026-11-29T04:01:12.838734"
     },
     {
       "title": "La Maison de nos rêves",
@@ -107,7 +95,7 @@
       "release": "2026-10-07T00:00:00.000Z",
       "cinema": "CGR Buxerolles",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011008"
+      "scraped_at": "2026-11-29T04:01:12.838750"
     },
     {
       "title": "Ducobu et le fantôme de Saint-Potache",
@@ -119,7 +107,7 @@
       "release": "2026-10-07T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774847"
+      "scraped_at": "2026-11-29T04:01:31.668831"
     },
     {
       "title": "La Maison de nos rêves",
@@ -131,7 +119,7 @@
       "release": "2026-10-07T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774852"
+      "scraped_at": "2026-11-29T04:01:31.668837"
     },
     {
       "title": "Mochy",
@@ -143,7 +131,7 @@
       "release": "2026-10-14T00:00:00.000Z",
       "cinema": "CGR Buxerolles",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.010956"
+      "scraped_at": "2026-11-29T04:01:12.838724"
     },
     {
       "title": "Malfaisante",
@@ -155,7 +143,7 @@
       "release": "2026-10-14T00:00:00.000Z",
       "cinema": "CGR Buxerolles",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011006"
+      "scraped_at": "2026-11-29T04:01:12.838747"
     },
     {
       "title": "Les Misérables",
@@ -167,7 +155,7 @@
       "release": "2026-10-14T00:00:00.000Z",
       "cinema": "CGR Buxerolles",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011043"
+      "scraped_at": "2026-11-29T04:01:12.838767"
     },
     {
       "title": "Les Misérables",
@@ -179,7 +167,7 @@
       "release": "2026-10-14T00:00:00.000Z",
       "cinema": "CGR Castille",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0096-cgr-poitiers-castille/",
-      "scraped_at": "2026-11-28T23:00:16.086273"
+      "scraped_at": "2026-11-29T04:01:22.279542"
     },
     {
       "title": "Mochy",
@@ -191,7 +179,7 @@
       "release": "2026-10-14T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774834"
+      "scraped_at": "2026-11-29T04:01:31.668823"
     },
     {
       "title": "Les Misérables",
@@ -203,7 +191,7 @@
       "release": "2026-10-14T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774886"
+      "scraped_at": "2026-11-29T04:01:31.668876"
     },
     {
       "title": "Karma",
@@ -215,7 +203,7 @@
       "release": "2026-10-21T00:00:00.000Z",
       "cinema": "CGR Buxerolles",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.010993"
+      "scraped_at": "2026-11-29T04:01:12.838733"
     },
     {
       "title": "Clayface",
@@ -227,7 +215,7 @@
       "release": "2026-10-21T00:00:00.000Z",
       "cinema": "CGR Castille",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0096-cgr-poitiers-castille/",
-      "scraped_at": "2026-11-28T23:00:16.086259"
+      "scraped_at": "2026-11-29T04:01:22.279512"
     },
     {
       "title": "Karma",
@@ -239,7 +227,7 @@
       "release": "2026-10-21T00:00:00.000Z",
       "cinema": "CGR Castille",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0096-cgr-poitiers-castille/",
-      "scraped_at": "2026-11-28T23:00:16.086261"
+      "scraped_at": "2026-11-29T04:01:22.279516"
     },
     {
       "title": "Karma",
@@ -251,7 +239,7 @@
       "release": "2026-10-21T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774842"
+      "scraped_at": "2026-11-29T04:01:31.668829"
     },
     {
       "title": "L’Histoire de Manon (The Royal Ballet)",
@@ -263,7 +251,7 @@
       "release": "2026-10-27T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774860"
+      "scraped_at": "2026-11-29T04:01:31.668845"
     },
     {
       "title": "Moulin",
@@ -275,19 +263,7 @@
       "release": "2026-10-28T00:00:00.000Z",
       "cinema": "CGR Buxerolles",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011003"
-    },
-    {
-      "title": "Papa où t'es ?",
-      "duration": "101 min",
-      "description": "À 27 ans, Nicolas n’a presque aucun souvenir de son enfance et n’a jamais connu son père. Séparé de sa mère à l’âge de trois ans, il a grandi placé entre familles d’accueil et foyers. Décidé à retrouver ce père qui l’a abandonné à la naissance, Nicolas récupère son dossier de l’Aide sociale à l’enfance et se lance sur sa trace. Une enquête qui va le mener jusqu’au Sénégal, à la rencontre de sa famille et d’une histoire qu’il connaît à peine.",
-      "poster": "https://all.web.img.acsta.net/img/2d/5b/2d5be7939e2b342391de951db5694ca7.jpg",
-      "genres": "Documentaire",
-      "certificate": "U",
-      "release": "2026-10-28T00:00:00.000Z",
-      "cinema": "CGR Buxerolles",
-      "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011024"
+      "scraped_at": "2026-11-29T04:01:12.838743"
     },
     {
       "title": "Le Fantôme de l'Opéra",
@@ -299,7 +275,19 @@
       "release": "2026-10-28T00:00:00.000Z",
       "cinema": "CGR Castille",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0096-cgr-poitiers-castille/",
-      "scraped_at": "2026-11-28T23:00:16.086266"
+      "scraped_at": "2026-11-29T04:01:22.279520"
+    },
+    {
+      "title": "Hope",
+      "duration": "157 min",
+      "description": "Les renforts sont partis maîtriser des feux de forêt et toutes les communications sont coupées. Au poste de police de Hope, Bum-seok et Sung-ae se démènent pour défendre leur village à la population vieillissante. Pendant ce temps, Sung-ki et ses amis partent à la poursuite de la bête dans la montagne mais se retrouvent eux-mêmes pris pour cible. Le malheur émane de l’ignorance. Après des avis divergents, il se transforme en une catastrophe qui touche l’univers entier.",
+      "poster": "https://all.web.img.acsta.net/img/37/eb/37eb88a0ce51e0295cac6fca4884a609.jpg",
+      "genres": "Thriller, Science fiction, Action",
+      "certificate": "-12A",
+      "release": "2026-10-28T00:00:00.000Z",
+      "cinema": "CGR Castille",
+      "source": "https://www.cgrcinemas.fr/horaire-film/p0096-cgr-poitiers-castille/",
+      "scraped_at": "2026-11-29T04:01:22.279535"
     },
     {
       "title": "Moulin",
@@ -311,7 +299,7 @@
       "release": "2026-10-28T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774849"
+      "scraped_at": "2026-11-29T04:01:31.668834"
     },
     {
       "title": "Godzilla Minus Zero",
@@ -323,7 +311,7 @@
       "release": "2026-11-04T00:00:00.000Z",
       "cinema": "CGR Buxerolles",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.010959"
+      "scraped_at": "2026-11-29T04:01:12.838727"
     },
     {
       "title": "Un bon patron",
@@ -335,7 +323,7 @@
       "release": "2026-11-04T00:00:00.000Z",
       "cinema": "CGR Buxerolles",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011010"
+      "scraped_at": "2026-11-29T04:01:12.838752"
     },
     {
       "title": "Peppa fête Noël",
@@ -347,7 +335,7 @@
       "release": "2026-11-04T00:00:00.000Z",
       "cinema": "CGR Buxerolles",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011021"
+      "scraped_at": "2026-11-29T04:01:12.838760"
     },
     {
       "title": "L'Affaire Marie-Claire",
@@ -359,7 +347,19 @@
       "release": "2026-11-04T00:00:00.000Z",
       "cinema": "CGR Buxerolles",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011041"
+      "scraped_at": "2026-11-29T04:01:12.838765"
+    },
+    {
+      "title": "Godzilla Minus Zero",
+      "duration": "135 min",
+      "description": "La guerre a détruit le Japon. Godzilla a réduit ses ultimes espoirs à zéro. Deux ans ont passé. Depuis, le pays se bat sans relâche pour se relever et retrouver peu à peu une vie quotidienne. Alors que l’humanité commence enfin à renouer avec une paix difficilement acquise, une nouvelle menace surgit et anéantit tout espoir en un instant. Il n’y aura pas de troisième fois. Tout s’achève ici.",
+      "poster": "https://all.web.img.acsta.net/img/62/57/625799426a89e53445b5fb0b842cd241.jpg",
+      "genres": "Science fiction",
+      "certificate": "-12",
+      "release": "2026-11-04T00:00:00.000Z",
+      "cinema": "CGR Castille",
+      "source": "https://www.cgrcinemas.fr/horaire-film/p0096-cgr-poitiers-castille/",
+      "scraped_at": "2026-11-29T04:01:22.279506"
     },
     {
       "title": "Club Kid",
@@ -371,7 +371,7 @@
       "release": "2026-11-04T00:00:00.000Z",
       "cinema": "CGR Castille",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0096-cgr-poitiers-castille/",
-      "scraped_at": "2026-11-28T23:00:16.086267"
+      "scraped_at": "2026-11-29T04:01:22.279522"
     },
     {
       "title": "Godzilla Minus Zero",
@@ -383,7 +383,7 @@
       "release": "2026-11-04T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774835"
+      "scraped_at": "2026-11-29T04:01:31.668824"
     },
     {
       "title": "Un bon patron",
@@ -395,7 +395,7 @@
       "release": "2026-11-04T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774853"
+      "scraped_at": "2026-11-29T04:01:31.668839"
     },
     {
       "title": "Peppa fête Noël",
@@ -407,7 +407,7 @@
       "release": "2026-11-04T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774870"
+      "scraped_at": "2026-11-29T04:01:31.668860"
     },
     {
       "title": "Carmen (The Royal Opera)",
@@ -419,7 +419,7 @@
       "release": "2026-11-10T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774862"
+      "scraped_at": "2026-11-29T04:01:31.668847"
     },
     {
       "title": "Comment braquer une banque",
@@ -431,7 +431,7 @@
       "release": "2026-11-11T00:00:00.000Z",
       "cinema": "CGR Buxerolles",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011000"
+      "scraped_at": "2026-11-29T04:01:12.838741"
     },
     {
       "title": "Scrooge",
@@ -443,7 +443,7 @@
       "release": "2026-11-11T00:00:00.000Z",
       "cinema": "CGR Buxerolles",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011013"
+      "scraped_at": "2026-11-29T04:01:12.838755"
     },
     {
       "title": "Il faut brûler Maman",
@@ -455,7 +455,7 @@
       "release": "2026-11-11T00:00:00.000Z",
       "cinema": "CGR Buxerolles",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011017"
+      "scraped_at": "2026-11-29T04:01:12.838757"
     },
     {
       "title": "Il faut brûler Maman",
@@ -467,7 +467,7 @@
       "release": "2026-11-11T00:00:00.000Z",
       "cinema": "CGR Castille",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0096-cgr-poitiers-castille/",
-      "scraped_at": "2026-11-28T23:00:16.086269"
+      "scraped_at": "2026-11-29T04:01:22.279524"
     },
     {
       "title": "Scrooge",
@@ -479,7 +479,7 @@
       "release": "2026-11-11T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774855"
+      "scraped_at": "2026-11-29T04:01:31.668840"
     },
     {
       "title": "Hunger Games : Lever de soleil sur la moisson",
@@ -491,7 +491,7 @@
       "release": "2026-11-18T00:00:00.000Z",
       "cinema": "CGR Buxerolles",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.010953"
+      "scraped_at": "2026-11-29T04:01:12.838712"
     },
     {
       "title": "Jupiter",
@@ -503,7 +503,7 @@
       "release": "2026-11-18T00:00:00.000Z",
       "cinema": "CGR Buxerolles",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011004"
+      "scraped_at": "2026-11-29T04:01:12.838745"
     },
     {
       "title": "Hunger Games : Lever de soleil sur la moisson",
@@ -515,7 +515,7 @@
       "release": "2026-11-18T00:00:00.000Z",
       "cinema": "CGR Castille",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0096-cgr-poitiers-castille/",
-      "scraped_at": "2026-11-28T23:00:16.086246"
+      "scraped_at": "2026-11-29T04:01:22.279493"
     },
     {
       "title": "Malika",
@@ -527,7 +527,7 @@
       "release": "2026-11-18T00:00:00.000Z",
       "cinema": "CGR Castille",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0096-cgr-poitiers-castille/",
-      "scraped_at": "2026-11-28T23:00:16.086264"
+      "scraped_at": "2026-11-29T04:01:22.279518"
     },
     {
       "title": "Camembert",
@@ -539,7 +539,7 @@
       "release": "2026-11-18T00:00:00.000Z",
       "cinema": "CGR Castille",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0096-cgr-poitiers-castille/",
-      "scraped_at": "2026-11-28T23:00:16.086272"
+      "scraped_at": "2026-11-29T04:01:22.279537"
     },
     {
       "title": "Hunger Games : Lever de soleil sur la moisson",
@@ -551,7 +551,7 @@
       "release": "2026-11-18T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774829"
+      "scraped_at": "2026-11-29T04:01:31.668818"
     },
     {
       "title": "Camembert",
@@ -563,7 +563,7 @@
       "release": "2026-11-18T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774883"
+      "scraped_at": "2026-11-29T04:01:31.668873"
     },
     {
       "title": "Paper Tiger",
@@ -575,7 +575,7 @@
       "release": "2026-11-25T00:00:00.000Z",
       "cinema": "CGR Buxerolles",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.010964"
+      "scraped_at": "2026-11-29T04:01:12.838729"
     },
     {
       "title": "Mon beau-père, ma belle-fille et moi",
@@ -587,7 +587,7 @@
       "release": "2026-11-25T00:00:00.000Z",
       "cinema": "CGR Buxerolles",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.010967"
+      "scraped_at": "2026-11-29T04:01:12.838730"
     },
     {
       "title": "Forty Love",
@@ -599,7 +599,7 @@
       "release": "2026-11-25T00:00:00.000Z",
       "cinema": "CGR Buxerolles",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011007"
+      "scraped_at": "2026-11-29T04:01:12.838749"
     },
     {
       "title": "Le Noël d'Ernest et Célestine",
@@ -611,7 +611,7 @@
       "release": "2026-11-25T00:00:00.000Z",
       "cinema": "CGR Buxerolles",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011019"
+      "scraped_at": "2026-11-29T04:01:12.838759"
     },
     {
       "title": "Billie, à la croisée des mondes",
@@ -623,7 +623,7 @@
       "release": "2026-11-25T00:00:00.000Z",
       "cinema": "CGR Buxerolles",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011037"
+      "scraped_at": "2026-11-29T04:01:12.838764"
     },
     {
       "title": "Mon beau-père, ma belle-fille et moi",
@@ -635,7 +635,7 @@
       "release": "2026-11-25T00:00:00.000Z",
       "cinema": "CGR Castille",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0096-cgr-poitiers-castille/",
-      "scraped_at": "2026-11-28T23:00:16.086258"
+      "scraped_at": "2026-11-29T04:01:22.279510"
     },
     {
       "title": "Billie, à la croisée des mondes",
@@ -647,7 +647,7 @@
       "release": "2026-11-25T00:00:00.000Z",
       "cinema": "CGR Castille",
       "source": "https://www.cgrcinemas.fr/horaire-film/p0096-cgr-poitiers-castille/",
-      "scraped_at": "2026-11-28T23:00:16.086270"
+      "scraped_at": "2026-11-29T04:01:22.279533"
     },
     {
       "title": "Mon beau-père, ma belle-fille et moi",
@@ -659,7 +659,7 @@
       "release": "2026-11-25T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774837"
+      "scraped_at": "2026-11-29T04:01:31.668826"
     },
     {
       "title": "Billie, à la croisée des mondes",
@@ -671,7 +671,7 @@
       "release": "2026-11-25T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774880"
+      "scraped_at": "2026-11-29T04:01:31.668869"
     },
     {
       "title": "Casse-Noisette (The Royal Ballet)",
@@ -683,67 +683,7 @@
       "release": "2026-12-01T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774850"
-    },
-    {
-      "title": "Claude",
-      "duration": "90 min",
-      "description": "Claude, 75 ans, aussi charmant qu’irresponsable, est mis à la porte par sa (quatrième) femme. Il se retrouve alors en garde alternée chez ses enfants, qu'il a pourtant évité toute sa vie. Cette cohabitation explosive et improbable pourrait bien, contre toute attente, recoller les morceaux d’une famille qu’il avait laissé filer.",
-      "poster": "https://all.web.img.acsta.net/img/6b/d1/6bd13f369a26f94b8d556c14ace58657.jpg",
-      "genres": "Comédie",
-      "certificate": "U",
-      "release": "2026-12-02T00:00:00.000Z",
-      "cinema": "CGR Buxerolles",
-      "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011016"
-    },
-    {
-      "title": "Mon fils président",
-      "duration": "79 min",
-      "description": "Le réalisateur du film « À BICYCLETTE ! », Mathias Mlekuz, embarque son ami Philippe pour une toute nouvelle aventure singulière à travers la France : accompagner Manolo, le fils cadet qui a pour projet de recueillir les 500 parrainages pour se lancer dans la campagne présidentielle et devenir président ! Une véritable odyssée sous forme de parcours initiatique tendre et humoristique qui révélera à chacun les sentiments profonds qui les unissent.",
-      "poster": "https://all.web.img.acsta.net/img/f8/25/f825b352d6167e959bf9e1ff5c54f681.jpg",
-      "genres": "Comédie",
-      "certificate": "U",
-      "release": "2026-12-02T00:00:00.000Z",
-      "cinema": "CGR Buxerolles",
-      "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011020"
-    },
-    {
-      "title": "Spider-Man: \"Brand New\" Brand New Day",
-      "duration": "157 min",
-      "description": "C’est un tout nouveau jour pour Peter Parker. Dans un monde qui ne se souvient plus de lui, il poursuit sans relâche sa lutte contre la criminalité. Mais le sentiment d’avoir été oublié par ses amis qui avancent désormais sans lui provoque un changement chez Peter qu’il n’est peut-être pas en mesure de contrôler. Et pourtant, c’est cette mutation qui pourrait être sa seule chance de s’opposer à un adversaire terrifiant, capable d’agir sans jamais être repéré et prêt à s’attaquer à la ville et à tous les proches de Spider-Man. Car si le monde ne se souvient plus de Peter Parker, lui ne l’a pas oublié…",
-      "poster": "https://all.web.img.acsta.net/img/ba/3e/ba3e4b5cd714efedcfc48a661e55ba61.jpg",
-      "genres": "Science fiction, Action, Aventure",
-      "certificate": null,
-      "release": "2026-12-02T00:00:00.000Z",
-      "cinema": "CGR Buxerolles",
-      "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011029"
-    },
-    {
-      "title": "Violent Night 2",
-      "duration": "110 min",
-      "description": "Si vous êtes sages, vous aurez des cadeaux du Père Noël. Si vous ne l’êtes pas, vous aurez ce que vous méritez. David Harbour (Stranger Things, BLACK WIDOW) enfile encore une fois son costume de Père Noël pour nous régaler tout au long de ce nouveau chapitre encore plus explosif et déjanté. VIOLENT NIGHT 2 produit par 87North, à qui on doit BULLET TRAIN, JOHN WICK, THE FALL GUY, ATOMIC BLONDE ainsi que la franchise NOBODY, est encore une fois réalisé par le spécialiste des films d’action Tommy Wirkola. En 2022, VIOLENT NIGHT avait fait sensation en mettant en scène un Père Noël aussi blasé que bagarreur qui mettait en échec une équipe de mercenaires, sauvant au passage une jeune fille et sa famille. Il rempile aujourd’hui, avec toujours autant de mauvaise grâce, pour se débarrasser d’un malfrat notoire (Jarred Harris de Fondation, la série inspirée de l’œuvre d’Isaac Asimov) qui terrorise les commerçants du centre commercial Silver Bell. Mais alors que l’esprit de Noel finit par le quitter, notre Père Noël se retrouve privé de sa magie pour défendre la joyeuse petite communauté du centre commercial, qui ne peut s’en sortir sans lui. Il va alors devoir trouver un autre moyen, au moins aussi efficace, pour affronter les voyous qui ne vont pas tarder à passer à l’action. Pour sauver la situation, le Père Noël devra retrouver foi en la bonté humaine et se résoudre à appeler celle qu’on n’appelle qu’en ultime recours et que personne ne veut avoir à affronter : la Mère Noël (Kristen Bell de Veronica Mars ou SANS SARAH RIEN NE VA).",
-      "poster": "https://all.web.img.acsta.net/img/5c/71/5c713bfabf643dd093071a507cb30c5a.jpg",
-      "genres": "Action, Comédie",
-      "certificate": "-12",
-      "release": "2026-12-02T00:00:00.000Z",
-      "cinema": "CGR Buxerolles",
-      "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011038"
-    },
-    {
-      "title": "Astérix - Le Royaume de Nubie",
-      "duration": "86 min",
-      "description": "Un village d’irréductibles Gaulois résiste encore et toujours à l’envahisseur… Mais pour combien de temps encore ? Un élixir de jouvence accidentellement versé dans la potion magique a transformé tout le village en enfants ! Une seule solution pour Astérix et Obélix : voyager loin, très loin… Jusqu’au Royaume de Nubie, où se trouve l’antidote qui sauvera le village !",
-      "poster": "https://all.web.img.acsta.net/img/5d/82/5d822abd6caebdff0b065a16e93b7f76.jpg",
-      "genres": "Animation, Famille, Aventure, Comédie, Historique",
-      "certificate": "U",
-      "release": "2026-12-02T00:00:00.000Z",
-      "cinema": "CGR Buxerolles",
-      "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011040"
+      "scraped_at": "2026-11-29T04:01:31.668836"
     },
     {
       "title": "Claude",
@@ -755,7 +695,7 @@
       "release": "2026-12-02T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774856"
+      "scraped_at": "2026-11-29T04:01:31.668842"
     },
     {
       "title": "Astérix - Le Royaume de Nubie",
@@ -767,7 +707,7 @@
       "release": "2026-12-02T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774882"
+      "scraped_at": "2026-11-29T04:01:31.668871"
     },
     {
       "title": "DOODSESKADER + HOLETEETH",
@@ -779,7 +719,7 @@
       "type": "Concert",
       "location": "Club",
       "source": "https://www.confort-moderne.fr/fr/agenda/event/DOODSESKADER-HOLETEETH/3152",
-      "scraped_at": "2026-11-28T23:01:42.086038"
+      "scraped_at": "2026-11-29T04:02:40.506474"
     },
     {
       "title": "ABAL",
@@ -791,19 +731,7 @@
       "type": "Concert",
       "location": "Confort Moderne, Poitiers",
       "source": "https://www.confort-moderne.fr/fr/agenda/event/ABAL/3155",
-      "scraped_at": "2026-11-28T23:01:42.947576"
-    },
-    {
-      "title": "Le Pape en France, au cœur d'un voyage historique",
-      "duration": "75 min",
-      "description": "Le pape Léon XIV est venu pour la première fois en France : quatre jours exceptionnels au cœur d’un pays en pleine crise de repères. De Paris à Lourdes et Metz, le film fait revivre de l’intérieur les rencontres qui ont marqué ce voyage : dirigeants, jeunes, malades, croyants ou non, confrontés aux grandes fractures de notre époque. À travers ces rencontres se dessine une France qui cherche à retrouver la paix et l’espérance.",
-      "poster": "https://all.web.img.acsta.net/img/5f/f5/5ff519af6bc0c26a8edae724584b4a2e.jpg",
-      "genres": "Documentaire",
-      "certificate": null,
-      "release": "2026-12-06T00:00:00.000Z",
-      "cinema": "CGR Buxerolles",
-      "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011026"
+      "scraped_at": "2026-11-29T04:02:41.184370"
     },
     {
       "title": "Changer l'eau des fleurs",
@@ -813,21 +741,9 @@
       "genres": "Drame",
       "certificate": "U",
       "release": "2026-12-09T00:00:00.000Z",
-      "cinema": "CGR Buxerolles",
-      "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.010977"
-    },
-    {
-      "title": "Le Chat chapeauté",
-      "duration": "114 min",
-      "description": "Le Chat se voit confier sa mission la plus difficile jusqu'à présent... aider deux frères et sœurs qui ont du mal à s'installer dans une nouvelle ville.",
-      "poster": "https://all.web.img.acsta.net/img/f6/50/f6509a9e13b24278f5961d06bbbbf393.jpg",
-      "genres": "Animation, Aventure, Comédie",
-      "certificate": null,
-      "release": "2026-12-09T00:00:00.000Z",
-      "cinema": "CGR Buxerolles",
-      "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011030"
+      "cinema": "CGR Castille",
+      "source": "https://www.cgrcinemas.fr/horaire-film/p0096-cgr-poitiers-castille/",
+      "scraped_at": "2026-11-29T04:01:22.279514"
     },
     {
       "title": "Changer l'eau des fleurs",
@@ -839,7 +755,7 @@
       "release": "2026-12-09T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774838"
+      "scraped_at": "2026-11-29T04:01:31.668828"
     },
     {
       "title": "Wildwood la prophétie de la forêt",
@@ -851,7 +767,7 @@
       "release": "2026-12-09T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774879"
+      "scraped_at": "2026-11-29T04:01:31.668868"
     },
     {
       "title": "[REPORTÉ] Brama + Guadal Tejaz",
@@ -863,7 +779,7 @@
       "type": "Concert",
       "location": "Confort Moderne, Poitiers",
       "source": "https://www.confort-moderne.fr/fr/agenda/event/REPORT-Brama-Guadal-Tejaz/3134",
-      "scraped_at": "2026-11-28T23:01:43.725589"
+      "scraped_at": "2026-11-29T04:02:41.792652"
     },
     {
       "title": "NOËL PARALLÈLE : KARAOKAY LIVE !",
@@ -875,7 +791,7 @@
       "type": "ConcertÉvénement",
       "location": "Confort Moderne, Poitiers",
       "source": "https://www.confort-moderne.fr/fr/agenda/event/NOL-PARALLLE-KARAOKAY-LIVE/3164",
-      "scraped_at": "2026-11-28T23:01:45.448987"
+      "scraped_at": "2026-11-29T04:02:43.614128"
     },
     {
       "title": "Avengers: Doomsday",
@@ -885,9 +801,9 @@
       "genres": "Aventure, Action",
       "certificate": null,
       "release": "2026-12-16T00:00:00.000Z",
-      "cinema": "CGR Buxerolles",
-      "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011032"
+      "cinema": "CGR Castille",
+      "source": "https://www.cgrcinemas.fr/horaire-film/p0096-cgr-poitiers-castille/",
+      "scraped_at": "2026-11-29T04:01:22.279529"
     },
     {
       "title": "Dune : Troisième partie",
@@ -897,9 +813,9 @@
       "genres": "Science fiction, Aventure, Action",
       "certificate": null,
       "release": "2026-12-16T00:00:00.000Z",
-      "cinema": "CGR Buxerolles",
-      "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011042"
+      "cinema": "CGR Castille",
+      "source": "https://www.cgrcinemas.fr/horaire-film/p0096-cgr-poitiers-castille/",
+      "scraped_at": "2026-11-29T04:01:22.279538"
     },
     {
       "title": "Avengers: Doomsday",
@@ -911,7 +827,7 @@
       "release": "2026-12-16T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774872"
+      "scraped_at": "2026-11-29T04:01:31.668862"
     },
     {
       "title": "Dune : Troisième partie",
@@ -923,31 +839,7 @@
       "release": "2026-12-16T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774884"
-    },
-    {
-      "title": "I Play Rocky",
-      "duration": "128 min",
-      "description": "L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa. Après avoir écrit le scénario de Rocky, Sylvester Stallone fait le pari le plus risqué de sa vie en misant tout sur lui-même. Il tient bon face à des obstacles insurmontables et refuse de transiger sur un point essentiel : il incarnera le rôle principal. Son audace, sa détermination et sa persévérance seront à l'origine de l'un des films les plus inspirants de tous les temps.",
-      "poster": "https://all.web.img.acsta.net/img/c9/87/c987728956b7340e22556d9a7502af9d.jpg",
-      "genres": "Biopic",
-      "certificate": "U",
-      "release": "2026-12-23T00:00:00.000Z",
-      "cinema": "CGR Buxerolles",
-      "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.010950"
-    },
-    {
-      "title": "Jumanji : Bienvenue dans notre monde",
-      "duration": "Inconnue",
-      "description": "Nos héros pensaient avoir définitivement laissés derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage.",
-      "poster": "https://all.web.img.acsta.net/img/22/8f/228f67224e6ed8c4b53925421847d4e0.jpg",
-      "genres": "Aventure, Comédie, Action",
-      "certificate": null,
-      "release": "2026-12-23T00:00:00.000Z",
-      "cinema": "CGR Buxerolles",
-      "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011033"
+      "scraped_at": "2026-11-29T04:01:31.668874"
     },
     {
       "title": "Jumanji : Bienvenue dans notre monde",
@@ -959,19 +851,7 @@
       "release": "2026-12-23T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774873"
-    },
-    {
-      "title": "L’Homme qui s’envola",
-      "duration": "97 min",
-      "description": "Quand Paul Chardonnet, riche et charismatique entrepreneur, meurt dans le crash de son jet privé, sa veuve Sarah se retrouve brutalement seule à la tête de l’empire familial. Mais pour cette mère de trois enfants, la situation s'aggrave encore avec l'arrivée de François Schneider, un détective mandaté par une compagnie d’assurance, et spécialisé dans les disparitions : si la mort de Paul Chardonnet ne s’avérait pas accidentelle, sa société se verrait refusée la colossale prime d’assurance promise.  À mesure que l'enquête avance, Sarah découvre alors que l’accident tragique de son mari ne manque pas de zones d’ombres…",
-      "poster": "https://all.web.img.acsta.net/img/8b/ca/8bca462d9e107ceacccff8e106e52baa.jpg",
-      "genres": "Thriller",
-      "certificate": null,
-      "release": "2026-12-30T00:00:00.000Z",
-      "cinema": "CGR Buxerolles",
-      "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011014"
+      "scraped_at": "2026-11-29T04:01:31.668863"
     },
     {
       "title": "[COMPLET] BEN plg + première partie",
@@ -983,19 +863,7 @@
       "type": "Concert",
       "location": "Salle de concerts",
       "source": "https://www.confort-moderne.fr/fr/agenda/event/COMPLET-BEN-plg-premire-partie/3127",
-      "scraped_at": "2026-11-28T23:01:46.576463"
-    },
-    {
-      "title": "Michel Sardou - Bercy 98 au cinéma",
-      "duration": "110 min",
-      "description": "Pour célébrer les 80 ans de Michel Sardou, le film du concert mythique de Bercy 98 est diffusé au cinéma dans une version remasterisée et mixée en Dolby Atmos. L’occasion de se retrouver ensemble pour fêter cet anniversaire et reprendre en chœur ses plus grandes chansons ! En 1998, Michel Sardou fait vibrer Bercy avec un spectacle grandiose à 360 degrés ! Sur une scène centrale en mouvement, au plus près de son public, il enchaîne 26 titres incontournables de son répertoire : « La maladie d’amour », « Je vais t’aimer », « En chantant », « Être une femme » et bien sûr… « Les Lacs du Connemara » ! Un spectacle qui rencontre un succès phénoménal ! Avec six concerts à guichets fermés à Bercy, plus de 570 000 spectateurs partout en France, cette tournée mémorable lui vaut une Victoire de la Musique en 1999.",
-      "poster": "https://all.web.img.acsta.net/img/94/10/9410d0911072c5bc454e54bb0f1eb9ee.jpg",
-      "genres": "Concert",
-      "certificate": null,
-      "release": "2027-01-26T00:00:00.000Z",
-      "cinema": "CGR Buxerolles",
-      "source": "https://www.cgrcinemas.fr/horaire-film/p0736-cgr-buxerolles-poitiers/",
-      "scraped_at": "2026-11-28T23:00:07.011027"
+      "scraped_at": "2026-11-29T04:02:44.524199"
     },
     {
       "title": "Le Crépuscule des dieux (The Royal Opera)",
@@ -1007,7 +875,7 @@
       "release": "2027-02-03T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774863"
+      "scraped_at": "2026-11-29T04:01:31.668850"
     },
     {
       "title": "Bibi Club + Jokari",
@@ -1019,7 +887,7 @@
       "type": "Concert",
       "location": "Club",
       "source": "https://www.confort-moderne.fr/fr/agenda/event/Bibi-Club-Jokari/3160",
-      "scraped_at": "2026-11-28T23:01:47.513030"
+      "scraped_at": "2026-11-29T04:02:45.187453"
     },
     {
       "title": "Typhee + Première partie",
@@ -1031,7 +899,7 @@
       "type": "Concert",
       "location": "Confort Moderne, Poitiers",
       "source": "https://www.confort-moderne.fr/fr/agenda/event/Typhee-Premire-partie/3156",
-      "scraped_at": "2026-11-28T23:01:48.554388"
+      "scraped_at": "2026-11-29T04:02:45.847970"
     },
     {
       "title": "Il Est Vilaine + Première partie",
@@ -1043,7 +911,7 @@
       "type": "Concert",
       "location": "Confort Moderne, Poitiers",
       "source": "https://www.confort-moderne.fr/fr/agenda/event/Il-Est-Vilaine-Premire-partie/3162",
-      "scraped_at": "2026-11-28T23:01:49.301840"
+      "scraped_at": "2026-11-29T04:02:46.835249"
     },
     {
       "title": "Così fan tutte (The Royal Opera)",
@@ -1055,7 +923,7 @@
       "release": "2027-02-23T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774865"
+      "scraped_at": "2026-11-29T04:01:31.668852"
     },
     {
       "title": "Tramhaus + Chevreuil",
@@ -1067,7 +935,7 @@
       "type": "Concert",
       "location": "Club",
       "source": "https://www.confort-moderne.fr/fr/agenda/event/Tramhaus-Chevreuil/3128",
-      "scraped_at": "2026-11-28T23:01:49.302168"
+      "scraped_at": "2026-11-29T04:02:46.835552"
     },
     {
       "title": "Juste Shani + Première partie",
@@ -1079,7 +947,7 @@
       "type": "Concert",
       "location": "Confort Moderne, Poitiers",
       "source": "https://www.confort-moderne.fr/fr/agenda/event/Juste-Shani-Premire-partie/3158",
-      "scraped_at": "2026-11-28T23:01:50.133012"
+      "scraped_at": "2026-11-29T04:02:47.504942"
     },
     {
       "title": "MEMORIALS",
@@ -1091,7 +959,7 @@
       "type": "Concert",
       "location": "Confort Moderne, Poitiers",
       "source": "https://www.confort-moderne.fr/fr/agenda/event/MEMORIALS/3163",
-      "scraped_at": "2026-11-28T23:01:50.872239"
+      "scraped_at": "2026-11-29T04:02:48.140854"
     },
     {
       "title": "Alice au Pays des Merveilles (The Royal Ballet)",
@@ -1103,7 +971,7 @@
       "release": "2027-03-23T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774826"
+      "scraped_at": "2026-11-29T04:01:31.668812"
     },
     {
       "title": "Festival À Corps - Errances Nocturnes",
@@ -1115,7 +983,7 @@
       "type": "Concert",
       "location": "Salle de concerts",
       "source": "https://www.confort-moderne.fr/fr/agenda/event/Festival-Corps-Errances-Nocturnes/3131",
-      "scraped_at": "2026-11-28T23:01:50.872538"
+      "scraped_at": "2026-11-29T04:02:48.141193"
     },
     {
       "title": "Le Lac des cygnes (The Royal Ballet)",
@@ -1127,7 +995,7 @@
       "release": "2027-04-22T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774857"
+      "scraped_at": "2026-11-29T04:01:31.668843"
     },
     {
       "title": "Tosca (The Royal Opera)",
@@ -1139,7 +1007,7 @@
       "release": "2027-05-05T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774866"
+      "scraped_at": "2026-11-29T04:01:31.668855"
     },
     {
       "title": "Roméo et Juliette (The Royal Ballet)",
@@ -1151,7 +1019,19 @@
       "release": "2027-05-25T00:00:00.000Z",
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774828"
+      "scraped_at": "2026-11-29T04:01:31.668816"
+    },
+    {
+      "title": "Tokyo Godfathers",
+      "duration": "92 min",
+      "description": "A Tokyo, pendant les fêtes de Noël, trois amis sans abri trouvent un bébé abandonné et une mystérieuse clé annonciatrice de folles aventures.",
+      "poster": "https://all.web.img.acsta.net/medias/nmedia/18/63/07/11/19462959.jpg",
+      "genres": "Animation, Aventure, Drame, Comédie",
+      "certificate": null,
+      "release": null,
+      "cinema": "CGR Castille",
+      "source": "https://www.cgrcinemas.fr/horaire-film/p0096-cgr-poitiers-castille/",
+      "scraped_at": "2026-11-29T04:01:22.279544"
     },
     {
       "title": "Altaïr Conférences - Rwanda, le paradis retrouvé",
@@ -1163,7 +1043,7 @@
       "release": null,
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774831"
+      "scraped_at": "2026-11-29T04:01:31.668820"
     },
     {
       "title": "ALTAÏR conférences - Bolivie, culture et traditions",
@@ -1175,7 +1055,7 @@
       "release": null,
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774832"
+      "scraped_at": "2026-11-29T04:01:31.668821"
     },
     {
       "title": "ALTAÏR conférences - Maroc Version Vanlife",
@@ -1187,7 +1067,7 @@
       "release": null,
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774867"
+      "scraped_at": "2026-11-29T04:01:31.668857"
     },
     {
       "title": "ALTAÏR conférences - Cuba Hasta Siempre",
@@ -1199,7 +1079,7 @@
       "release": null,
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774869"
+      "scraped_at": "2026-11-29T04:01:31.668859"
     },
     {
       "title": "ALTAÏR conférences - Canada, Terre des grands espaces",
@@ -1211,7 +1091,7 @@
       "release": null,
       "cinema": "CGR Fontaine-le-Comte",
       "source": "https://www.cgrcinemas.fr/horaire-film/w8624-cgr-fontaine-le-comte-poitiers/",
-      "scraped_at": "2026-11-28T23:00:25.774878"
+      "scraped_at": "2026-11-29T04:01:31.668866"
     },
     {
       "title": "Les actualitésdu Parc des Expositions",
@@ -1219,7 +1099,7 @@
       "poster": "https://www.parcexpo-grandpoitiers.fr/app/uploads/2025/11/nuit-orientation-2026.png",
       "cinema": "Parc Expo Grand Poitiers",
       "source": "https://www.parcexpo-grandpoitiers.fr/agenda/evenement/la-nuit-de-lorientation/",
-      "scraped_at": "2026-11-28T23:00:32.543006"
+      "scraped_at": "2026-11-29T04:01:39.766714"
     },
     {
       "title": "La Nuit de l’Orientation",
@@ -1227,7 +1107,7 @@
       "poster": "https://www.parcexpo-grandpoitiers.fr/app/uploads/2025/11/nuit-orientation-2026.png",
       "cinema": "Parc Expo Grand Poitiers",
       "source": "https://www.parcexpo-grandpoitiers.fr/agenda/evenement/la-nuit-de-lorientation/",
-      "scraped_at": "2026-11-28T23:00:32.543172"
+      "scraped_at": "2026-11-29T04:01:39.766895"
     },
     {
       "title": "Stellar Festival",
@@ -1235,7 +1115,7 @@
       "poster": "https://www.parcexpo-grandpoitiers.fr/app/uploads/2022/10/stellar-dec2026-768x960.jpg",
       "cinema": "Parc Expo Grand Poitiers",
       "source": "https://www.parcexpo-grandpoitiers.fr/agenda/evenement/stellar-festival-winter-edition/",
-      "scraped_at": "2026-11-28T23:00:32.543301"
+      "scraped_at": "2026-11-29T04:01:39.767067"
     },
     {
       "title": "Randonnée pédestre",
@@ -1243,7 +1123,7 @@
       "poster": "https://www.parcexpo-grandpoitiers.fr/app/uploads/2022/12/randonnee-pedestre-2027-768x1082.png",
       "cinema": "Parc Expo Grand Poitiers",
       "source": "https://www.parcexpo-grandpoitiers.fr/agenda/evenement/randonnee-pedestre/",
-      "scraped_at": "2026-11-28T23:00:32.543417"
+      "scraped_at": "2026-11-29T04:01:39.767211"
     },
     {
       "title": "Le Salon du Lycéen et de l’Etudiant",
@@ -1251,7 +1131,7 @@
       "poster": "https://www.parcexpo-grandpoitiers.fr/app/uploads/2022/10/Etudiant-8560-768x512.jpg",
       "cinema": "Parc Expo Grand Poitiers",
       "source": "https://www.parcexpo-grandpoitiers.fr/agenda/evenement/le-salon-du-lyceen-et-de-letudiant/",
-      "scraped_at": "2026-11-28T23:00:32.543540"
+      "scraped_at": "2026-11-29T04:01:39.767367"
     },
     {
       "title": "Salon de l’Apprentissage et de l’Orientation",
@@ -1259,7 +1139,7 @@
       "poster": "https://www.parcexpo-grandpoitiers.fr/app/uploads/2023/12/COMPEX-1014-768x512.jpg",
       "cinema": "Parc Expo Grand Poitiers",
       "source": "https://www.parcexpo-grandpoitiers.fr/agenda/evenement/salon-apprentissage-orientation/",
-      "scraped_at": "2026-11-28T23:00:32.543657"
+      "scraped_at": "2026-11-29T04:01:39.767512"
     },
     {
       "title": "Salon des Antiquités militaires de Poitiers",
@@ -1267,7 +1147,7 @@
       "poster": "https://www.parcexpo-grandpoitiers.fr/app/uploads/2023/09/COMPEXArmesAnciennes-1016-768x512.jpg",
       "cinema": "Parc Expo Grand Poitiers",
       "source": "https://www.parcexpo-grandpoitiers.fr/agenda/evenement/salon-des-armes-anciennes-et-de-luniforme/",
-      "scraped_at": "2026-11-28T23:00:32.543773"
+      "scraped_at": "2026-11-29T04:01:39.767657"
     },
     {
       "title": "Gamers Assembly",
@@ -1275,7 +1155,7 @@
       "poster": "https://www.parcexpo-grandpoitiers.fr/app/uploads/2022/09/der190605158-768x512.jpg",
       "cinema": "Parc Expo Grand Poitiers",
       "source": "https://www.parcexpo-grandpoitiers.fr/evenement/gamers-assembly/",
-      "scraped_at": "2026-11-28T23:00:32.543891"
+      "scraped_at": "2026-11-29T04:01:39.767802"
     },
     {
       "title": "Foire de Poitiers",
@@ -1283,7 +1163,7 @@
       "poster": "https://www.parcexpo-grandpoitiers.fr/app/uploads/2024/03/FoireJ2-1090-768x512.jpg",
       "cinema": "Parc Expo Grand Poitiers",
       "source": "https://www.parcexpo-grandpoitiers.fr/evenement/foire-de-poitiers/",
-      "scraped_at": "2026-11-28T23:00:32.544024"
+      "scraped_at": "2026-11-29T04:01:39.767940"
     },
     {
       "title": "La ferme s’invite",
@@ -1291,7 +1171,7 @@
       "poster": "https://www.parcexpo-grandpoitiers.fr/app/uploads/2024/03/Ferme-1060-768x512.jpg",
       "cinema": "Parc Expo Grand Poitiers",
       "source": "https://www.parcexpo-grandpoitiers.fr/evenement/la-ferme-sinvite/",
-      "scraped_at": "2026-11-28T23:00:32.544142"
+      "scraped_at": "2026-11-29T04:01:39.768095"
     },
     {
       "title": "Les actualitésdu Parc des Expositions",
@@ -1299,7 +1179,7 @@
       "poster": "https://www.parcexpo-grandpoitiers.fr/app/uploads/2022/09/Maison-1072-scaled-e1681486984338-768x512.jpg",
       "cinema": "Parc Expo Grand Poitiers",
       "source": "https://www.parcexpo-grandpoitiers.fr/actualites/",
-      "scraped_at": "2026-11-28T23:00:32.544256"
+      "scraped_at": "2026-11-29T04:01:39.768232"
     },
     {
       "title": "Les espaces à disposition",
@@ -1307,7 +1187,7 @@
       "poster": "https://www.parcexpo-grandpoitiers.fr/app/uploads/2022/08/export-Fichier-10.png",
       "cinema": "Parc Expo Grand Poitiers",
       "source": "https://www.parcexpo-grandpoitiers.fr/informations-pratiques/espaces/",
-      "scraped_at": "2026-11-28T23:00:32.544382"
+      "scraped_at": "2026-11-29T04:01:39.768384"
     },
     {
       "title": "Actuellement à l'affiche",
@@ -1319,7 +1199,7 @@
       "release": null,
       "cinema": "TAP Cinéma Poitiers",
       "source": "https://www.tap-poitiers.com#notre-salut",
-      "scraped_at": "2026-11-28T23:00:34.658677"
+      "scraped_at": "2026-11-29T04:01:41.636003"
     },
     {
       "title": "Notre salut",
@@ -1331,7 +1211,7 @@
       "release": null,
       "cinema": "TAP Cinéma Poitiers",
       "source": "https://www.tap-poitiers.com/cinema/notre-salut/",
-      "scraped_at": "2026-11-28T23:00:35.620072"
+      "scraped_at": "2026-11-29T04:01:42.490787"
     },
     {
       "title": "Quelques mots d’amour",
@@ -1343,7 +1223,7 @@
       "release": null,
       "cinema": "TAP Cinéma Poitiers",
       "source": "https://www.tap-poitiers.com/cinema/quelques-mots-d-amour/",
-      "scraped_at": "2026-11-28T23:00:36.668316"
+      "scraped_at": "2026-11-29T04:01:43.338762"
     },
     {
       "title": "Wild Horse Nine",
@@ -1355,7 +1235,7 @@
       "release": null,
       "cinema": "TAP Cinéma Poitiers",
       "source": "https://www.tap-poitiers.com/cinema/wild-horse-nine/",
-      "scraped_at": "2026-11-28T23:00:37.481624"
+      "scraped_at": "2026-11-29T04:01:44.312488"
     },
     {
       "title": "L’Âge d’or",
@@ -1367,7 +1247,7 @@
       "release": null,
       "cinema": "TAP Cinéma Poitiers",
       "source": "https://www.tap-poitiers.com/cinema/l-age-d-or/",
-      "scraped_at": "2026-11-28T23:00:38.093247"
+      "scraped_at": "2026-11-29T04:01:45.184144"
     },
     {
       "title": "Fais-moi un signe",
@@ -1379,7 +1259,7 @@
       "release": null,
       "cinema": "TAP Cinéma Poitiers",
       "source": "https://www.tap-poitiers.com/cinema/fais-moi-un-signe/",
-      "scraped_at": "2026-11-28T23:00:38.712312"
+      "scraped_at": "2026-11-29T04:01:46.054050"
     },
     {
       "title": "Gabin",
@@ -1391,7 +1271,7 @@
       "release": null,
       "cinema": "TAP Cinéma Poitiers",
       "source": "https://www.tap-poitiers.com/cinema/gabin/",
-      "scraped_at": "2026-11-28T23:00:39.894565"
+      "scraped_at": "2026-11-29T04:01:47.105459"
     },
     {
       "title": "Le Merveilleux Hiver de Tom le chat",
@@ -1403,7 +1283,7 @@
       "release": null,
       "cinema": "TAP Cinéma Poitiers",
       "source": "https://www.tap-poitiers.com/cinema/le-merveilleux-hiver-de-tom-le-chat/",
-      "scraped_at": "2026-11-28T23:00:41.035150"
+      "scraped_at": "2026-11-29T04:01:47.841831"
     },
     {
       "title": "Un bon petit soldat",
@@ -1415,7 +1295,7 @@
       "release": null,
       "cinema": "TAP Cinéma Poitiers",
       "source": "https://www.tap-poitiers.com/cinema/un-bon-petit-soldat-2/",
-      "scraped_at": "2026-11-28T23:00:42.001514"
+      "scraped_at": "2026-11-29T04:01:48.947666"
     },
     {
       "title": "Demain je tombe amoureux",
@@ -1427,7 +1307,7 @@
       "release": null,
       "cinema": "TAP Cinéma Poitiers",
       "source": "https://www.tap-poitiers.com/cinema/demain-je-tombe-amoureux/",
-      "scraped_at": "2026-11-28T23:00:42.988957"
+      "scraped_at": "2026-11-29T04:01:49.747253"
     },
     {
       "title": "15 18",
@@ -1439,7 +1319,7 @@
       "release": null,
       "cinema": "TAP Cinéma Poitiers",
       "source": "https://www.tap-poitiers.com/cinema/15-18-2/",
-      "scraped_at": "2026-11-28T23:00:43.611274"
+      "scraped_at": "2026-11-29T04:01:50.520224"
     },
     {
       "title": "Les Braves (Coward)",
@@ -1451,19 +1331,7 @@
       "release": null,
       "cinema": "TAP Cinéma Poitiers",
       "source": "https://www.tap-poitiers.com/cinema/les-braves-coward/",
-      "scraped_at": "2026-11-28T23:00:44.643971"
-    },
-    {
-      "title": "Le Faux Soir",
-      "duration": "2h12 min",
-      "description": "1943. Les Nazis occupent la Belgique et font du quotidien national,Le Soir, leur outil de propagande. Alors qu’il est interdit de commémorer le 11 novembre, un groupe de résistants a une idée folle : et si, pour remonter le moral des Belges, ils parvenaient à imprimer une fausse édition duSoir?",
-      "poster": "https://www.tap-poitiers.com/wp-content/thumbnails/uploads/2026/10/le-faux-soir-i-120x160-sd-tt-width-150-height-204-crop-1-bgcolor-000000.jpg",
-      "genres": null,
-      "certificate": null,
-      "release": null,
-      "cinema": "TAP Cinéma Poitiers",
-      "source": "https://www.tap-poitiers.com/cinema/le-faux-soir/",
-      "scraped_at": "2026-11-28T23:00:45.645811"
+      "scraped_at": "2026-11-29T04:01:51.287662"
     },
     {
       "title": "Vesna",
@@ -1475,7 +1343,7 @@
       "release": null,
       "cinema": "TAP Cinéma Poitiers",
       "source": "https://www.tap-poitiers.com/cinema/vesna/",
-      "scraped_at": "2026-11-28T23:00:46.263884"
+      "scraped_at": "2026-11-29T04:01:51.842926"
     },
     {
       "title": "L’Une des leurs",
@@ -1487,7 +1355,7 @@
       "release": null,
       "cinema": "TAP Cinéma Poitiers",
       "source": "https://www.tap-poitiers.com/cinema/l-une-des-leurs/",
-      "scraped_at": "2026-11-28T23:00:47.232644"
+      "scraped_at": "2026-11-29T04:01:52.597520"
     },
     {
       "title": "Ben’imana",
@@ -1499,7 +1367,7 @@
       "release": null,
       "cinema": "TAP Cinéma Poitiers",
       "source": "https://www.tap-poitiers.com/cinema/ben-imana/",
-      "scraped_at": "2026-11-28T23:00:48.254126"
+      "scraped_at": "2026-11-29T04:01:53.677454"
     },
     {
       "title": "Le Procès du chien",
@@ -1511,7 +1379,7 @@
       "release": null,
       "cinema": "TAP Cinéma Poitiers",
       "source": "https://www.tap-poitiers.com/cinema/le-proces-du-chien-2/",
-      "scraped_at": "2026-11-28T23:00:49.382022"
+      "scraped_at": "2026-11-29T04:01:54.434865"
     },
     {
       "title": "Fatherland",
@@ -1523,7 +1391,7 @@
       "release": null,
       "cinema": "TAP Cinéma Poitiers",
       "source": "https://www.tap-poitiers.com/cinema/fatherland/",
-      "scraped_at": "2026-11-28T23:00:50.030576"
+      "scraped_at": "2026-11-29T04:01:55.151209"
     },
     {
       "title": "Un peu avant minuit",
@@ -1535,7 +1403,7 @@
       "release": null,
       "cinema": "TAP Cinéma Poitiers",
       "source": "https://www.tap-poitiers.com/cinema/un-peu-avant-minuit/",
-      "scraped_at": "2026-11-28T23:00:50.663479"
+      "scraped_at": "2026-11-29T04:01:55.681388"
     },
     {
       "title": "Blaise",
@@ -1547,7 +1415,7 @@
       "release": null,
       "cinema": "TAP Cinéma Poitiers",
       "source": "https://www.tap-poitiers.com/cinema/blaise/",
-      "scraped_at": "2026-11-28T23:00:51.284365"
+      "scraped_at": "2026-11-29T04:01:56.458038"
     },
     {
       "title": "Congo Boy",
@@ -1559,7 +1427,7 @@
       "release": null,
       "cinema": "TAP Cinéma Poitiers",
       "source": "https://www.tap-poitiers.com/cinema/congo-boy/",
-      "scraped_at": "2026-11-28T23:00:51.900602"
+      "scraped_at": "2026-11-29T04:01:57.252320"
     },
     {
       "title": "Trust Me",
@@ -1571,7 +1439,7 @@
       "release": null,
       "cinema": "TAP Cinéma Poitiers",
       "source": "https://www.tap-poitiers.com/cinema/trust-me/",
-      "scraped_at": "2026-11-28T23:00:52.542790"
+      "scraped_at": "2026-11-29T04:01:58.065329"
     },
     {
       "title": "Amazigh",
@@ -1581,7 +1449,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/amazigh/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:00:54.214026"
+      "scraped_at": "2026-11-29T04:01:59.135049"
     },
     {
       "title": "Immaqaa, ici peut-être",
@@ -1591,7 +1459,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/immaqaa-ici-peut-etre/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:00:54.992530"
+      "scraped_at": "2026-11-29T04:01:59.673163"
     },
     {
       "title": "Chostakovitch, Mozart",
@@ -1601,7 +1469,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/chostakovitch-mozart/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:00:55.604414"
+      "scraped_at": "2026-11-29T04:02:00.192677"
     },
     {
       "title": "La Fabuleuse Histoire de l’opéra-comique",
@@ -1611,7 +1479,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/la-fabuleuse-histoire-de-l-opera-comique/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:00:56.821311"
+      "scraped_at": "2026-11-29T04:02:01.082678"
     },
     {
       "title": "Les Vêpres de Monteverdi",
@@ -1621,7 +1489,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/les-vepres-de-monteverdi/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:00:57.920637"
+      "scraped_at": "2026-11-29T04:02:01.960816"
     },
     {
       "title": "DELETE",
@@ -1631,7 +1499,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/delete/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:00:58.557177"
+      "scraped_at": "2026-11-29T04:02:02.554000"
     },
     {
       "title": "MAKOTO SAN",
@@ -1641,7 +1509,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/makoto-san/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:00:59.519554"
+      "scraped_at": "2026-11-29T04:02:03.075508"
     },
     {
       "title": "Dual",
@@ -1651,7 +1519,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/dual/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:00.625509"
+      "scraped_at": "2026-11-29T04:02:04.005535"
     },
     {
       "title": "Tambour de Pan",
@@ -1661,7 +1529,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/tambour-de-pan/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:01.514629"
+      "scraped_at": "2026-11-29T04:02:04.534186"
     },
     {
       "title": "Hervé x MazelFreten",
@@ -1671,7 +1539,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/herve-x-mazelfreten/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:02.133050"
+      "scraped_at": "2026-11-29T04:02:05.067987"
     },
     {
       "title": "Tomber sans bruit",
@@ -1681,7 +1549,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/tomber-sans-bruit/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:03.026553"
+      "scraped_at": "2026-11-29T04:02:05.856080"
     },
     {
       "title": "Les Métamorphoses",
@@ -1691,7 +1559,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/les-metamorphoses/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:03.660446"
+      "scraped_at": "2026-11-29T04:02:06.398620"
     },
     {
       "title": "Cherubini, Berlioz, Schumann",
@@ -1701,7 +1569,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/cherubini-berlioz-schumann/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:05.312750"
+      "scraped_at": "2026-11-29T04:02:08.356998"
     },
     {
       "title": "La Loi du Marché",
@@ -1711,7 +1579,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/la-loi-du-marche/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:06.353560"
+      "scraped_at": "2026-11-29T04:02:08.887493"
     },
     {
       "title": "Cantates de Bach",
@@ -1721,7 +1589,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/cantates-de-bach/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:07.257218"
+      "scraped_at": "2026-11-29T04:02:09.694686"
     },
     {
       "title": "Charlot s’amuse",
@@ -1731,7 +1599,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/charlot-s-amuse/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:07.904033"
+      "scraped_at": "2026-11-29T04:02:10.508288"
     },
     {
       "title": "Les Voix de Carmen",
@@ -1741,7 +1609,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/les-voix-de-carmen/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:08.935434"
+      "scraped_at": "2026-11-29T04:02:11.430242"
     },
     {
       "title": "Symphonies",
@@ -1751,7 +1619,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/symphonies/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:09.854007"
+      "scraped_at": "2026-11-29T04:02:11.954088"
     },
     {
       "title": "Pourquoi les poules préfèrent être élevées en batterie",
@@ -1761,7 +1629,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/pourquoi-les-poules-preferent-etre-elevees-en-batterie/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:10.793028"
+      "scraped_at": "2026-11-29T04:02:12.927211"
     },
     {
       "title": "Yongoyély",
@@ -1771,7 +1639,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/yongoyely/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:11.849337"
+      "scraped_at": "2026-11-29T04:02:13.904458"
     },
     {
       "title": "Chœur et orchestre des jeunes",
@@ -1781,7 +1649,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/choeur-et-orchestre-des-jeunes-10/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:12.690541"
+      "scraped_at": "2026-11-29T04:02:14.692611"
     },
     {
       "title": "Figures argentines",
@@ -1791,7 +1659,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/figures-argentines/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:13.612667"
+      "scraped_at": "2026-11-29T04:02:15.492357"
     },
     {
       "title": "Austerlitz",
@@ -1801,7 +1669,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/austerlitz/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:14.584447"
+      "scraped_at": "2026-11-29T04:02:16.390893"
     },
     {
       "title": "Singe",
@@ -1811,7 +1679,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/singe/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:15.891572"
+      "scraped_at": "2026-11-29T04:02:17.201872"
     },
     {
       "title": "Performeureuses",
@@ -1821,7 +1689,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/performeureuses/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:17.752662"
+      "scraped_at": "2026-11-29T04:02:18.987117"
     },
     {
       "title": "Le Bal des ardents",
@@ -1831,7 +1699,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/le-bal-des-ardents/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:18.368741"
+      "scraped_at": "2026-11-29T04:02:19.806879"
     },
     {
       "title": "Naïade",
@@ -1841,7 +1709,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/naiade/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:19.252421"
+      "scraped_at": "2026-11-29T04:02:20.955878"
     },
     {
       "title": "Errances nocturnes",
@@ -1851,7 +1719,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/errances-nocturnes/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:20.129085"
+      "scraped_at": "2026-11-29T04:02:21.739189"
     },
     {
       "title": "LA LIESSE",
@@ -1861,7 +1729,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/la-liesse/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:21.477116"
+      "scraped_at": "2026-11-29T04:02:22.485849"
     },
     {
       "title": "About Love and Death",
@@ -1871,7 +1739,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/about-love-and-death/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:22.364648"
+      "scraped_at": "2026-11-29T04:02:23.217776"
     },
     {
       "title": "Poitiers",
@@ -1881,7 +1749,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/poitiers/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:22.984123"
+      "scraped_at": "2026-11-29T04:02:23.995130"
     },
     {
       "title": "Bruitage",
@@ -1891,7 +1759,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/bruitage/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:23.881032"
+      "scraped_at": "2026-11-29T04:02:24.835237"
     },
     {
       "title": "We, Sex & Fun",
@@ -1901,7 +1769,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/we-sex-fun/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:24.825022"
+      "scraped_at": "2026-11-29T04:02:25.619765"
     },
     {
       "title": "El ángulo muerto",
@@ -1911,7 +1779,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/el-angulo-muerto/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:25.623772"
+      "scraped_at": "2026-11-29T04:02:26.512608"
     },
     {
       "title": "Après moi, le déluge",
@@ -1921,7 +1789,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/apres-moi-le-deluge/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:26.232045"
+      "scraped_at": "2026-11-29T04:02:27.034498"
     },
     {
       "title": "Royaume",
@@ -1931,7 +1799,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/royaume/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:27.667240"
+      "scraped_at": "2026-11-29T04:02:27.555910"
     },
     {
       "title": "JE(S)",
@@ -1941,7 +1809,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/jes/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:29.272024"
+      "scraped_at": "2026-11-29T04:02:29.232891"
     },
     {
       "title": "Mozart",
@@ -1951,7 +1819,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/mozart-5/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:30.252974"
+      "scraped_at": "2026-11-29T04:02:30.070839"
     },
     {
       "title": "Histoire d’un Cid",
@@ -1961,7 +1829,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/histoire-d-un-cid/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:31.271958"
+      "scraped_at": "2026-11-29T04:02:31.072601"
     },
     {
       "title": "Philip Glass",
@@ -1971,7 +1839,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/philip-glass/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:31.904427"
+      "scraped_at": "2026-11-29T04:02:31.621252"
     },
     {
       "title": "Jardin d’Éther",
@@ -1981,7 +1849,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/jardin-d-ether/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:32.802973"
+      "scraped_at": "2026-11-29T04:02:32.407424"
     },
     {
       "title": "Les 100 non-accordéonistes",
@@ -1991,7 +1859,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/les-100-non-accordeonistes/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:33.733448"
+      "scraped_at": "2026-11-29T04:02:33.285233"
     },
     {
       "title": "Festival des Arts à l’école",
@@ -2001,7 +1869,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/festival-des-arts-a-l-ecole/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:34.594811"
+      "scraped_at": "2026-11-29T04:02:34.055429"
     },
     {
       "title": "Dirau",
@@ -2011,7 +1879,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/dirau/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:35.459571"
+      "scraped_at": "2026-11-29T04:02:34.823120"
     },
     {
       "title": "Alex Lutz",
@@ -2021,7 +1889,7 @@
       "cinema": "TAP Poitiers",
       "source": "https://www.tap-poitiers.com/spectacle/alex-lutz/",
       "reservation": null,
-      "scraped_at": "2026-11-28T23:01:36.081602"
+      "scraped_at": "2026-11-29T04:02:35.343116"
     },
     {
       "title": "Custom Bliss",
@@ -2033,7 +1901,7 @@
       "type": "Exposition",
       "location": "Entrepôt + Galerie Jardin",
       "source": "https://www.confort-moderne.fr/fr/agenda/event/Custom-Bliss/3141",
-      "scraped_at": "2026-11-28T23:01:40.051534"
+      "scraped_at": "2026-11-29T04:02:39.089779"
     },
     {
       "title": "Appel à projet curatorial / Automne 2027",
@@ -2045,7 +1913,7 @@
       "type": "Partenariat",
       "location": "",
       "source": "https://www.confort-moderne.fr/fr/agenda/event/Appel-projet-curatorial-Automne-2027/3165",
-      "scraped_at": "2026-11-28T23:01:41.024874"
+      "scraped_at": "2026-11-29T04:02:39.737856"
     },
     {
       "title": "Café Parlanjhe - Les contes de Noël",
@@ -2057,7 +1925,7 @@
       "type": "Rencontre",
       "location": "Confort Moderne, Poitiers",
       "source": "https://www.confort-moderne.fr/fr/agenda/event/Caf-Parlanjhe-Les-contes-de-Nol/3168",
-      "scraped_at": "2026-11-28T23:01:44.455126"
+      "scraped_at": "2026-11-29T04:02:42.720069"
     },
     {
       "title": "Atelier *Créer ton site web* #3",
@@ -2069,7 +1937,7 @@
       "type": "WorkshopAtelier",
       "location": "Confort Moderne, Poitiers",
       "source": "https://www.confort-moderne.fr/fr/agenda/event/Atelier-Crer-ton-site-web-3/3166",
-      "scraped_at": "2026-11-28T23:01:46.576142"
+      "scraped_at": "2026-11-29T04:02:44.523845"
     }
   ]
 }
